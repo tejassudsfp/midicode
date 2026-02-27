@@ -1,0 +1,103 @@
+{
+  "midi_device_name": "MPK mini",
+  "drum_pads": {
+    "pad_1": {
+      "note": 36,
+      "action": "previous_tab",
+      "description": "Go to previous tab (Cmd+Shift+[)"
+    },
+    "pad_2": {
+      "note": 37,
+      "action": "next_tab",
+      "description": "Go to next tab (Cmd+Shift+])"
+    },
+    "pad_3": {
+      "note": 38,
+      "action": "cmd_tab",
+      "description": "Cmd+Tab: hold + joystick L/R to switch apps"
+    },
+    "pad_4": {
+      "note": 39,
+      "action": "wispr_flow",
+      "description": "Wispr Flow: hold=record, double-tap=audio mode"
+    },
+    "pad_5": {
+      "note": 40,
+      "action": "play_pause",
+      "description": "Play/pause music"
+    },
+    "pad_6": {
+      "note": 41,
+      "action": "open_app",
+      "app": "Spotify",
+      "description": "Open Spotify"
+    },
+    "pad_7": {
+      "note": 42,
+      "action": "delete_key",
+      "description": "Delete/Backspace key"
+    },
+    "pad_8": {
+      "note": 43,
+      "action": "return_key",
+      "description": "Return/Enter key"
+    }
+  },
+  "knobs": {
+    "knob_1": {
+      "cc": 1,
+      "action": "none",
+      "description": "Conflicts with joystick Y-axis — leave unassigned"
+    },
+    "knob_2": {
+      "cc": 2,
+      "action": "track_switch",
+      "description": "Turn right=next track, turn left=previous track"
+    },
+    "knob_3": {
+      "cc": 3,
+      "action": "volume",
+      "description": "System volume (0-127 maps to 0-100%)"
+    },
+    "knob_4": { "cc": 4, "action": "none", "description": "Unassigned" },
+    "knob_5": { "cc": 5, "action": "none", "description": "Unassigned" },
+    "knob_6": { "cc": 6, "action": "none", "description": "Unassigned" },
+    "knob_7": { "cc": 7, "action": "none", "description": "Unassigned" },
+    "knob_8": { "cc": 8, "action": "none", "description": "Unassigned" }
+  },
+  "joystick": {
+    "enabled": true,
+    "y_axis_cc": 1,
+    "up_action": "arrow_up",
+    "down_action": "arrow_down",
+    "left_action": "arrow_left",
+    "right_action": "arrow_right",
+    "dead_zone": 50,
+    "repeat_interval_ms": 150,
+    "description": "Y-axis (CC1): up/down arrows, X-axis (pitchwheel): left/right arrows"
+  },
+  "piano_keys": {
+    "enabled": true,
+    "tab_mapping": {
+      "48": 1,
+      "50": 2,
+      "52": 3,
+      "53": 4,
+      "55": 5,
+      "57": 6,
+      "59": 7,
+      "60": 8,
+      "62": 9
+    },
+    "tab_mapping_description": "White keys C3-D4 map to tabs 1-9 (Cmd+1 through Cmd+9)"
+  },
+  "wispr_flow": {
+    "double_tap_threshold_ms": 400,
+    "hold_threshold_ms": 200,
+    "right_option_key_code": 61
+  },
+  "track_switch": {
+    "cooldown_ms": 150,
+    "threshold": 64
+  }
+}
